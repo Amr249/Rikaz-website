@@ -1,0 +1,274 @@
+[
+ {
+  "no": 1,
+  "title": "CCNA 200-301",
+  "accreditor": "Cisco",
+  "field": "التقنية والأمن السيبراني",
+  "field_key": "tech",
+  "price_sar": 1800
+ },
+ {
+  "no": 2,
+  "title": "CCNP ENCOR 350-401",
+  "accreditor": "Cisco",
+  "field": "التقنية والأمن السيبراني",
+  "field_key": "tech",
+  "price_sar": 2500
+ },
+ {
+  "no": 3,
+  "title": "CompTIA Security+",
+  "accreditor": "CompTIA",
+  "field": "التقنية والأمن السيبراني",
+  "field_key": "tech",
+  "price_sar": 1800
+ },
+ {
+  "no": 4,
+  "title": "CompTIA Network+",
+  "accreditor": "CompTIA",
+  "field": "التقنية والأمن السيبراني",
+  "field_key": "tech",
+  "price_sar": 2500
+ },
+ {
+  "no": 5,
+  "title": "MOS",
+  "accreditor": "Microsoft",
+  "field": "البيانات والتحول الرقمي",
+  "field_key": "data",
+  "price_sar": 1700
+ },
+ {
+  "no": 6,
+  "title": "تحليل البيانات بالإكسل",
+  "accreditor": "",
+  "field": "البيانات والتحول الرقمي",
+  "field_key": "data",
+  "price_sar": 800
+ },
+ {
+  "no": 7,
+  "title": "Power BI",
+  "accreditor": "Microsoft",
+  "field": "البيانات والتحول الرقمي",
+  "field_key": "data",
+  "price_sar": 1130
+ },
+ {
+  "no": 8,
+  "title": "PMP",
+  "accreditor": "PMI",
+  "field": "إدارة المشاريع والجودة",
+  "field_key": "pm",
+  "price_sar": 2000
+ },
+ {
+  "no": 9,
+  "title": "PMI-RMP",
+  "accreditor": "PMI",
+  "field": "إدارة المشاريع والجودة",
+  "field_key": "pm",
+  "price_sar": 2000
+ },
+ {
+  "no": 10,
+  "title": "CAPM",
+  "accreditor": "PMI",
+  "field": "إدارة المشاريع والجودة",
+  "field_key": "pm",
+  "price_sar": 1200
+ },
+ {
+  "no": 11,
+  "title": "Lean Six Sigma Green Belt",
+  "accreditor": "IASSC",
+  "field": "إدارة المشاريع والجودة",
+  "field_key": "pm",
+  "price_sar": 1150
+ },
+ {
+  "no": 12,
+  "title": "Lean Six Sigma Yellow Belt",
+  "accreditor": "IASSC",
+  "field": "إدارة المشاريع والجودة",
+  "field_key": "pm",
+  "price_sar": 1600
+ },
+ {
+  "no": 13,
+  "title": "GRCP",
+  "accreditor": "OCEG",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 2900
+ },
+ {
+  "no": 14,
+  "title": "aPHRi",
+  "accreditor": "HRCI",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 4500
+ },
+ {
+  "no": 15,
+  "title": "PHRi",
+  "accreditor": "HRCI",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 4500
+ },
+ {
+  "no": 16,
+  "title": "APTD",
+  "accreditor": "ATD",
+  "field": "التدريب وتطوير المواهب",
+  "field_key": "talent",
+  "price_sar": 7000
+ },
+ {
+  "no": 17,
+  "title": "CPTD",
+  "accreditor": "ATD",
+  "field": "التدريب وتطوير المواهب",
+  "field_key": "talent",
+  "price_sar": 11000
+ },
+ {
+  "no": 18,
+  "title": "SHRM-CP",
+  "accreditor": "SHRM",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 8000
+ },
+ {
+  "no": 19,
+  "title": "المستوى الثالث CIPD",
+  "accreditor": "CIPD",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 8000
+ },
+ {
+  "no": 20,
+  "title": "المستوى الخامس CIPD",
+  "accreditor": "CIPD",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 12000
+ },
+ {
+  "no": 21,
+  "title": "نظام العمل السعودي",
+  "accreditor": "",
+  "field": "الموارد البشرية",
+  "field_key": "hr",
+  "price_sar": 800
+ },
+ {
+  "no": 22,
+  "title": "إدارة المنصات الحكومية",
+  "accreditor": "",
+  "field": "البيانات والتحول الرقمي",
+  "field_key": "data",
+  "price_sar": 600
+ },
+ {
+  "no": 23,
+  "title": "تدريب المدربين TOT",
+  "accreditor": "المؤسسة العامة للتدريب",
+  "field": "التدريب وتطوير المواهب",
+  "field_key": "talent",
+  "price_sar": 800
+ },
+ {
+  "no": 24,
+  "title": "مؤشرات الأداء KPIs",
+  "accreditor": "",
+  "field": "التدريب وتطوير المواهب",
+  "field_key": "talent",
+  "price_sar": 900
+ },
+ {
+  "no": 25,
+  "title": "المدقق الداخلي — CIA",
+  "accreditor": "IIA",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 3300
+ },
+ {
+  "no": 26,
+  "title": "مسؤول إدارة المخاطر — CRMO",
+  "accreditor": "AGRC",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 5000
+ },
+ {
+  "no": 27,
+  "title": "التخطيط وإدارة المخزون — CPIM",
+  "accreditor": "ASCM",
+  "field": "سلاسل الإمداد",
+  "field_key": "scm",
+  "price_sar": 9000
+ },
+ {
+  "no": 28,
+  "title": "سلاسل الإمداد — CSCP",
+  "accreditor": "APICS",
+  "field": "سلاسل الإمداد",
+  "field_key": "scm",
+  "price_sar": 9000
+ },
+ {
+  "no": 29,
+  "title": "تحليل الأعمال — CBAP",
+  "accreditor": "IIBA",
+  "field": "تحليل الأعمال والابتكار",
+  "field_key": "ba",
+  "price_sar": 6000
+ },
+ {
+  "no": 30,
+  "title": "استشاري مبتدئ — CJC",
+  "accreditor": "GMCI",
+  "field": "تحليل الأعمال والابتكار",
+  "field_key": "ba",
+  "price_sar": 20000
+ },
+ {
+  "no": 31,
+  "title": "مساعد الابتكار — CInA",
+  "accreditor": "GInI",
+  "field": "تحليل الأعمال والابتكار",
+  "field_key": "ba",
+  "price_sar": 7000
+ },
+ {
+  "no": 32,
+  "title": "فني المحاسبة",
+  "accreditor": "SOCPA",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 3800
+ },
+ {
+  "no": 33,
+  "title": "الجاهزية المهنية للمحاسبين",
+  "accreditor": "SOCPA",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 7000
+ },
+ {
+  "no": 34,
+  "title": "أخصائي ضريبة القيمة المضافة",
+  "accreditor": "SOCPA",
+  "field": "المحاسبة والتدقيق والمخاطر",
+  "field_key": "acc",
+  "price_sar": 5500
+ }
+]
