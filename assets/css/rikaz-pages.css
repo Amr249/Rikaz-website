@@ -320,3 +320,37 @@ select.rs-select { appearance: none; -webkit-appearance: none; font-family: var(
   .rs-session { gap: 1rem; padding: 1rem; }
   .rs-help { flex-direction: column; align-items: stretch; }
 }
+
+/* Business hero and statistics */
+.rb-stats .rj-stat {
+  min-height: 9.65rem;
+  justify-content: center;
+  padding-block: 1.65rem;
+}
+
+.rb-stats .rj-stat b {
+  font-size: var(--rikaz-stat-number-size);
+}
+
+.rb-stats .rj-stat > span {
+  font-size: var(--rikaz-stat-label-size);
+  font-weight: 700;
+  color: var(--rikaz-dark);
+  line-height: 1.5;
+}
+
+@media (min-width: 100rem) {
+  .rb-hero .container-large, .rb-stats .container-large,
+  .rb-hero .rj-wrap, .rb-stats .rj-wrap {
+    max-width: clamp(85rem, 78vw, 108rem);
+  }
+
+  .rb-hero .rj-hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(4rem, 5vw, 7rem);
+  }
+
+  .rb-hero .rj-photo { aspect-ratio: 1.45; }
+  .rb-hero .rj-hero-text h1 { font-size: clamp(3.5rem, 3.2vw, 4.75rem); }
+  .rb-hero .rj-hero-text p { max-width: 40rem; font-size: 1.2rem; }
+}

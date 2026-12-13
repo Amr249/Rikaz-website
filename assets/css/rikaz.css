@@ -2112,3 +2112,52 @@ details[open] > summary .rp-mod_i .is-minus { display: block; }
   .rikaz-nav .nav-menu.w-nav-menu { gap: .85rem; }
   .rikaz-nav .nav-menu > .nav-link, .rikaz-nav .nav-menu .rikaz-navdd-toggle { font-size: 15px; }
 }
+
+
+/* Statistics cards shared by the home, inner and course pages. */
+:root {
+  --rikaz-stat-number-size: 3.5rem;
+  --rikaz-stat-label-size: 1rem;
+}
+
+.rikaz-hero .rh-stat-num, .ra-stat b, .rp-stats b {
+  font-size: var(--rikaz-stat-number-size);
+}
+
+.rikaz-hero .rh-stat-label, .rikaz-hero .rh-stat-word,
+.ra-stat span, .rp-stats span {
+  font-size: var(--rikaz-stat-label-size);
+}
+
+.rikaz-hero .rh-trainees .rh-stat-num,
+.rikaz-hero .rh-rate .rh-stat-num {
+  flex-wrap: wrap;
+}
+
+.rikaz-hero .rh-rate .rh-stat-label { white-space: normal; }
+.rikaz-hero .rh-stat-num, .rp-stats b { overflow-wrap: anywhere; }
+
+.rikaz-hero .rh-stats, .rp-stats {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr));
+}
+
+/* ---------- Wide screens ----------
+   Every size on the site is in rem, so from 1600px up the root size grows with the window (and is held back by its
+   height, so one-screen sections still fit). Up to 1600px nothing changes. */
+@media (min-width: 1600px) {
+  html { font-size: max(16px, min(1vw, 1.95vh)); }
+  /* home: header and hero use the width of the screen, also on ultra-wide monitors where the height sets the root size */
+  .rikaz-nav--over .container-large.nav,
+  .rikaz-hero-split .container-large { max-width: max(80rem, 80vw); }
+  .rikaz-hero-split .home-hero-texts_wrapper { max-width: max(40rem, 44vw); }
+}
+
+/* home header while the split hero is still behind it: solid, split exactly like the hero (dark panel = 35%),
+   so the dark side never smears through the glass and both buttons stay readable */
+@media (min-width: 992px) {
+  .rikaz-nav--over.is-over-hero:not(.is-scrolled) { background: linear-gradient(to right, #1A1A1A 35%, #fff 35%); }
+}
+/* login button over dark sections */
+.rikaz-nav.is-scrolled.on-dark .nav-buttons-wrap > .button:first-child .button-content { border-color: rgba(255, 255, 255, .7) !important; color: #fff !important; }
+/* dropdown titles follow the other links over dark sections */
+@media (min-width: 992px) { .rikaz-nav.is-scrolled.on-dark .nav-menu .rikaz-navdd > .rikaz-navdd-toggle { color: rgba(255, 255, 255, .86) !important; } }
